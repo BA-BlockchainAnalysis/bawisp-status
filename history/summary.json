@@ -44,19 +44,19 @@
     "url": "https://polygon-bor-rpc.publicnode.com",
     "icon": "https://icons.duckduckgo.com/ip3/polygon-bor-rpc.publicnode.com.ico",
     "slug": "polygon-rpc",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.51%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
     "time": 124,
-    "timeDay": 36,
-    "timeWeek": 74,
-    "timeMonth": 101,
+    "timeDay": 62,
+    "timeWeek": 78,
+    "timeMonth": 102,
     "timeYear": 124,
     "dailyMinutesDown": {
-      "2026-12-30": 0
+      "2026-12-30": 7
     }
   },
   {
