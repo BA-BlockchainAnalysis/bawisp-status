@@ -13,7 +13,7 @@
     "time": 242,
     "timeDay": 90,
     "timeWeek": 135,
-    "timeMonth": 228,
+    "timeMonth": 231,
     "timeYear": 242,
     "dailyMinutesDown": {
       "2026-11-02": 395
@@ -33,7 +33,7 @@
     "time": 936,
     "timeDay": 747,
     "timeWeek": 1020,
-    "timeMonth": 906,
+    "timeMonth": 910,
     "timeYear": 936,
     "dailyMinutesDown": {
       "2026-11-02": 395
@@ -44,18 +44,20 @@
     "url": "https://polygon-bor-rpc.publicnode.com",
     "icon": "https://icons.duckduckgo.com/ip3/polygon-bor-rpc.publicnode.com.ico",
     "slug": "polygon-rpc",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 125,
-    "timeDay": 41,
-    "timeWeek": 80,
+    "time": 124,
+    "timeDay": 36,
+    "timeWeek": 74,
     "timeMonth": 101,
-    "timeYear": 125,
-    "dailyMinutesDown": {}
+    "timeYear": 124,
+    "dailyMinutesDown": {
+      "2026-12-30": 0
+    }
   },
   {
     "name": "Bitcoin timestamp calendar",
@@ -71,7 +73,7 @@
     "time": 726,
     "timeDay": 188,
     "timeWeek": 677,
-    "timeMonth": 688,
+    "timeMonth": 706,
     "timeYear": 726,
     "dailyMinutesDown": {}
   }
