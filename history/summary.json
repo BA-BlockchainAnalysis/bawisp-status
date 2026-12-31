@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 242,
-    "timeDay": 90,
-    "timeWeek": 135,
-    "timeMonth": 231,
+    "timeDay": 221,
+    "timeWeek": 138,
+    "timeMonth": 228,
     "timeYear": 242,
     "dailyMinutesDown": {
       "2026-11-02": 395
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 936,
-    "timeDay": 747,
-    "timeWeek": 1020,
-    "timeMonth": 910,
+    "timeDay": 943,
+    "timeWeek": 1036,
+    "timeMonth": 907,
     "timeYear": 936,
     "dailyMinutesDown": {
       "2026-11-02": 395
@@ -46,18 +46,16 @@
     "slug": "polygon-rpc",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.51%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 124,
-    "timeDay": 62,
-    "timeWeek": 78,
-    "timeMonth": 102,
+    "timeDay": 98,
+    "timeWeek": 82,
+    "timeMonth": 101,
     "timeYear": 124,
-    "dailyMinutesDown": {
-      "2026-12-30": 7
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Bitcoin timestamp calendar",
@@ -70,11 +68,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 726,
-    "timeDay": 188,
-    "timeWeek": 677,
-    "timeMonth": 706,
-    "timeYear": 726,
+    "time": 727,
+    "timeDay": 895,
+    "timeWeek": 715,
+    "timeMonth": 694,
+    "timeYear": 727,
     "dailyMinutesDown": {}
   }
 ]
